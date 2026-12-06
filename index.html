@@ -201,6 +201,8 @@
 
         const startingZoom = isSmallScreen ? 14.25 : 15.75;
 
+        const CARTO_API_KEY = 'cb1_5m40_1_d0b64487b6ed36491edb66b8';
+
         const map = new maplibregl.Map({
             container: 'map',
             style: {
@@ -209,11 +211,8 @@
                     osm: {
                         type: 'raster',
                         tiles: [
-                            'https://a.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png',
-                            'https://b.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png',
-                            'https://c.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png',
-                            'https://d.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}.png'
-                        ],
+        `https://basemaps.cartocdn.com/rastertiles/dark_all/{z}/{x}/{y}.png?key=${CARTO_API_KEY}`
+    ],
                         tileSize: 256,
                         attribution: '&copy; OpenStreetMap contributors'
                     },
@@ -221,11 +220,8 @@
                     osmLight: {
                         type: 'raster',
                         tiles: [
-                            'https://a.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png',
-                            'https://b.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png',
-                            'https://c.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png',
-                            'https://d.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png'
-                        ],
+        `https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}.png?key=${CARTO_API_KEY}`
+    ],
                         tileSize: 256,
                         attribution: '&copy; OpenStreetMap contributors &copy; CARTO'
                     },
@@ -233,11 +229,8 @@
                     osmLightNoLabels: {
                         type: 'raster',
                         tiles: [
-                            'https://a.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}.png',
-                            'https://b.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}.png',
-                            'https://c.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}.png',
-                            'https://d.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}.png'
-                        ],
+        `https://basemaps.cartocdn.com/rastertiles/light_nolabels/{z}/{x}/{y}.png?key=${CARTO_API_KEY}`
+    ],
                         tileSize: 256,
                         attribution: '&copy; OpenStreetMap contributors &copy; CARTO'
                     },
